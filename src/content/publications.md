@@ -1,5 +1,11 @@
 Complete publication list can be found in my [Google Scholar](https://scholar.google.com/citations?user=WcIQUTsAAAAJ&hl=en).
 
+1. Zhili Chen, **Bin Cheng**, Zhan Yu.
+*Non-Interactive Classical Verification of Quantum Computation in the Plain Model*. [arXiv:2612.40447](https://arxiv.org/abs/2612.40447)
+
+1. Naixu Guo, **Bin Cheng**, Patrick Rebentrost, Feng Pan.
+*Classical Algorithms for Quantum Many-Body Systems in Equilibrium*. [arXiv:2612.15446](https://arxiv.org/abs/2612.15446)
+
 1. **Bin Cheng**, Naixu Guo, Feng Pan.
 *Certifying Quantum Code and Circuit Distances at Scale*. [arXiv:2611.08247](https://arxiv.org/abs/2611.08247)
 
